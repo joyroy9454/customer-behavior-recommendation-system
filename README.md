@@ -108,20 +108,4 @@ The Recommendation Quality page reads the saved notebook metrics. Warm-start and
 - Displayed revenue is calculated from eligible line items (`quantity × price`).
 - Notebook evaluation results describe the notebook's evaluation cohort and cutoff; dashboard date/country filters do not recalculate those model metrics.
 
-## Uploading to GitHub
 
-From the project directory, after installing Git LFS:
-
-```bash
-git lfs install
-git init
-git add .gitattributes .gitignore README.md requirements.txt app.py dashboard_data.py
-git add engine.ipynb segmented_customers_output.csv online_retail_II.xlsx artifacts/
-git status
-git commit -m "Add retail analytics recommendation dashboard"
-git branch -M main
-git remote add origin <your-repository-url>
-git push -u origin main
-```
-
-Review `git status` before committing. Do not add credentials, local environments, caches or private data. Confirm Git LFS reports the workbook and model files as LFS-tracked before pushing.
