@@ -1,0 +1,18 @@
+{
+  "data_file": "online_retail_II.xlsx",
+  "source_rows": 1033036,
+  "eligible_customer_purchase_rows": 776587,
+  "eligible_customer_count": 5852,
+  "reference_date": "2011-12-10T12:50:00",
+  "temporal_cutoff": "2011-09-10T12:50:00",
+  "cluster_count": 4,
+  "random_seed": 42,
+  "warm_evaluation_customer_count": 800,
+  "cold_evaluation_customer_count": 596,
+  "catalog_size": 4445,
+  "popularity_coverage_percent": 0.22497187851518563,
+  "personalized_cf_coverage_percent": 11.811023622047244,
+  "python_version": "3.12.6",
+  "pandas_version": "3.0.3",
+  "scikit_learn_version": "1.6.1"
+}
